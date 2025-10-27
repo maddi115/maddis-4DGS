@@ -1,0 +1,2 @@
+Python 3.10.14
+/home/maddi/miniforge/envs/hust4dgs/bin/python

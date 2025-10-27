@@ -1,0 +1,2 @@
+ e49506654e8e11ed8a62d22bcb693e943fdecacf ../submodules/depth-diff-gaussian-rasterization (remotes/origin/depth-mean3D-1-ge495066)
+ 44f764299fa305faf6ec5ebd99939e0508331503 ../submodules/simple-knn (44f7642)

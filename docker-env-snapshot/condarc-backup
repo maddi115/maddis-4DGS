@@ -1,0 +1,7 @@
+channels:
+  - defaults
+  - conda-forge
+  - pytorch
+  - nvidia
+auto_activate_base: false
+channel_priority: flexible

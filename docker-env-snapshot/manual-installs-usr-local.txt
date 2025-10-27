@@ -1,0 +1,9 @@
+total 92112
+drwxr-xr-x  2 root  root      4096 Oct 21 12:25 .
+drwxr-xr-x 10 root  root      4096 May 12 10:52 ..
+lrwxrwxrwx  1 root  root        20 Oct  2 04:15 cloudflared -> /usr/bin/cloudflared
+lrwxrwxrwx  1 root  root        55 Apr 29 11:17 kubectl -> /mnt/wsl/docker-desktop/cli-tools/usr/local/bin/kubectl
+-rwxr-xr-x  1 maddi maddi 28184760 Jun 10 08:45 ngrok
+-rwxr-xr-x  1 root  root  34640768 Oct 16 15:27 ollama
+-rwxr-xr-x  2 root  root  15738104 May  6 21:02 python3.7
+-rwxr-xr-x  2 root  root  15738104 May  6 21:02 python3.7m

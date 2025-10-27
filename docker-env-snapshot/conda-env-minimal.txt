@@ -1,0 +1,10 @@
+name: hust4dgs
+channels:
+  - defaults
+  - conda-forge
+  - pytorch
+  - nvidia
+dependencies:
+  - python=3.10
+  - cuda-toolkit=12.1
+prefix: /home/maddi/miniforge/envs/hust4dgs
